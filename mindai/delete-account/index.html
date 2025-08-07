@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Eliminar Cuenta – MindAI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 40px;
+            background-color: #f7f9fc;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #1565C0;
+        }
+        form {
+            margin-top: 20px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #1565C0;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0d47a1;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧠 Eliminar cuenta – MindAI</h1>
+    <p>Si deseas eliminar tu cuenta y todos tus datos asociados, puedes hacerlo completando este formulario. Esta acción es permanente y no se puede deshacer.</p>
+
+    <form method="POST" action="https://api.nebutech.cl/mindai/delete">
+        <label for="email">Correo electrónico asociado a tu cuenta:</label>
+        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+
+        <label for="reason">Motivo de eliminación (opcional):</label>
+        <textarea id="reason" name="reason" rows="4" placeholder="¿Por qué deseas eliminar tu cuenta?"></textarea>
+
+        <button type="submit">Eliminar mi cuenta</button>
+    </form>
+</body>
+</html>
